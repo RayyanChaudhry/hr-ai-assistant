@@ -1,0 +1,4 @@
+.venv/
+__pycache__/
+*.pyc
+hr_assistant.db
